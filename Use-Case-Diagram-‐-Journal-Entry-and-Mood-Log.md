@@ -7,19 +7,19 @@ The primary actor in all of these interactions is the User, who can create, view
 **Use Cases**
 
 * **Add Journal Entry**
-> The user writes a new journal entry by giving it a title, some text, and selecting their overall mood for the day.
+    * The user writes a new journal entry by giving it a title, some text, and selecting their overall mood for the day.
 
 * **View Journal Entry / View All Entries**
-> The user can look back at previous entries, either through a full list or by clicking specific days on a calendar view.
+    * The user can look back at previous entries, either through a full list or by clicking specific days on a calendar view.
 
 * **Edit Journal Entry**
-> The user can update an existing entry if they want to change the text or adjust their selected mood.
+    * The user can update an existing entry if they want to change the text or adjust their selected mood.
 
 * **Delete Journal Entry**
-> Th user can remove an entry from their journal if they no longer want it saved.
+    * Th user can remove an entry from their journal if they no longer want it saved.
 
 * **Tag Mood (In Progress)**
-> This optional extension lets the user tag each entry with a simple mood indicator. It expands on the Add Entry use case.
+    * This optional extension lets the user tag each entry with a simple mood indicator. It expands on the Add Entry use case.
 
 
 ***
