@@ -23,17 +23,17 @@ The detailed class diagram shows the actual fields, methods, and relationships w
 **Detailed Diagram**
 
 *  **App** 
-> * Serves as the main entry point of the program
-> * Used to start and load the journaling feature
+    * Serves as the main entry point of the program
+    * Used to start and load the journaling feature
 
 *  **Journal Entry** 
-> * Represents a single journal entry created by the user
-> * Includes the date, title, body text, and mood selection
-> * Has helper methods like getDate(), getEntry(), and toString() to support the MVP
+    * Represents a single journal entry created by the user
+    * Includes the date, title, body text, and mood selection
+    * Has helper methods like getDate(), getEntry(), and toString() to support the MVP
 
 *  **Journal** 
-> * Stores all JournalEntry objects
-> * Provides methods to add, view, edit, and delete entries
-> * Keeps track of how many entries currently exist
+    * Stores all JournalEntry objects
+    * Provides methods to add, view, edit, and delete entries
+    * Keeps track of how many entries currently exist
 
 <img width="1092" height="495" alt="image" src="https://github.com/user-attachments/assets/34458d7e-7973-4910-b800-6961d4007624" />
