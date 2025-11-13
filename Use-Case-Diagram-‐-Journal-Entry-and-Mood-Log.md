@@ -3,6 +3,7 @@ This section explains the main use cases behind our MVP: a journaling tool built
 The primary actor in all of these interactions is the User, who can create, view, edit, and delete journal entries. Each entry includes a title, body text, and may feature a quick mood rating (happy, neutral, or sad). These use cases represent the core functionality we worked on during this sprint and connect directly to the issues we have in our GitHub project.
 
 **Use Cases**
+
 **1. Add Journal Entry**
 The user writes a new journal entry by giving it a title, some text, and selecting their overall mood for the day.
 Related Issue: [Insert Issue Link]
