@@ -2,9 +2,9 @@ This section summarizes the class diagrams we used to guide the design and imple
 
 We focused on three main classes:
 
-* App – the starting point of the feature
-* Journal – manages the list of journal entries
-* JournalEntry – represents an individual entry with its date, title, text, and mood
+* App - the starting point of the feature
+* Journal - manages the list of journal entries
+* JournalEntry - represents an individual entry with its date, title, text, and mood
 
 These diagrams helped us organize our code structure and understand how the different parts of the journaling system interact with each other.
 
